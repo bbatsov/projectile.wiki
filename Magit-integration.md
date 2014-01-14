@@ -1,0 +1,1 @@
+`projectile-vc-dir` (`C-c p v`) will pick up magit if present and use `magit-status` instead of `vc-dir`.

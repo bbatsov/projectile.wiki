@@ -11,10 +11,8 @@ and then turning off caching:
 Here is the override I am using:
 
 
-`
     (defun projectile-get-ext-command() ""
          (concat "<PATHTOEVERYTHINGSEARCH>\\es.exe -r " 
             (concat (replace-regexp-in-string "/" "\\\\" default-directory t t) 
             ".+[^\\\\]\\.[^\\\\]+$ | tr '\\n' '\\0'"))
          )
-`
